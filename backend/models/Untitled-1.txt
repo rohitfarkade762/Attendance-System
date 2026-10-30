@@ -1,0 +1,3 @@
+# 
+
+{"success":true,"message":"Attendance Backend API is running perfectly! 🚀"}
